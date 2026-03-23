@@ -1,0 +1,4 @@
+interface:
+  display_name: "MariaDB 11.3 SQL Compatibility"
+  short_description: "Guardrails for MariaDB 11.3 SQL"
+  default_prompt: "Use $mariadb-11-3-sql-compat to write, review, or rewrite SQL so it stays compatible with MariaDB 11.3."
